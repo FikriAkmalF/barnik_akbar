@@ -1,0 +1,97 @@
+/* navbar.css */
+
+body {
+    font-family: "Ancizar Serif", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d0ccc7;
+    color: #333;
+    /* Sesuaikan padding-top dengan tinggi navbar yang baru */
+    padding-top: 80px; /* Mengurangi padding dari 80px ke 60px atau 56px */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Memastikan area konten utama mengambil sisa ruang yang tersedia */
+main {
+    flex-grow: 1;
+    padding-bottom: 20px;
+}
+
+/* Memastikan navbar berada di atas elemen lain */
+.navbar {
+    z-index: 1030;
+    /* Mengurangi padding vertikal pada navbar untuk membuatnya lebih ramping */
+    padding-top: 0.5rem; /* Default Bootstrap sekitar 0.5rem (8px) */
+    padding-bottom: 0.5rem; /* Default Bootstrap sekitar 0.5rem (8px) */
+}
+
+/* Mengatur tinggi gambar logo agar tidak terlalu besar */
+.navbar-brand img {
+    height: 40px; /* Mengurangi tinggi logo dari 50px menjadi 40px */
+    width: auto;
+    margin-right: 8px; /* Sedikit penyesuaian margin jika perlu */
+}
+
+/* Mengurangi ukuran font untuk nama "Barnik Akbar" di kanan */
+.navbar-text {
+    font-size: 1rem; /* Mengurangi dari 1.25rem menjadi 1rem atau 1.1rem */
+    font-weight: bold;
+}
+
+/* Mengurangi ukuran font untuk item menu */
+.navbar-nav .nav-item .nav-link {
+    font-size: 0.95rem; /* Mengurangi ukuran font link navigasi */
+    padding: 0.5rem 1rem; /* Sesuaikan padding link agar tidak terlalu lebar */
+}
+
+/* Gaya umum untuk setiap bagian (section) */
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Gaya tombol "Cek Sekarang" */
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #218838; /* Saya mengembalikan warna asli saat hover */
+}
+
+
+/* Gaya default untuk semua tautan navigasi */
+.navbar-nav .nav-link {
+    color: #8b7360; /* Warna cokelat muda default Anda */
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* Gaya saat tautan sedang AKTIF (Hanya Warna Teks yang Berubah) */
+.navbar-nav .nav-link.active {
+    /* Warna yang berbeda dan lebih menonjol untuk menandai halaman aktif */
+    color: #5e4a3c; /* Contoh: Warna cokelat yang lebih tua */
+    font-weight: bold; /* Teks akan menjadi tebal */
+    /* HILANGKAN border-bottom DI SINI */
+}
+
+/* Gaya saat tautan di-hover (diarahkan kursor) */
+.navbar-nav .nav-link:hover {
+    color: #a49182; /* Warna yang sedikit lebih terang saat di-hover */
+}
+
+/* Pastikan warna teks "Barnik Akbar" tetap sama */
+.navbar-text {
+    color: #8b7360 !important;
+}
